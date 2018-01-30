@@ -20,3 +20,7 @@ http://localhost:8080/albums/?artist=nirvana&title=nevermind
 curl -X GET -H "Accept:application/json" http://0.0.0.0:8080 | python -m json.tool
 vimdiff <(curl -X GET -i http://0.0.0.0:8080) <(curl -X GET -i -H "Accept:application/json" http://0.0.0.0:8080)
 ```
+
+
+### DEPLOY
+https://stackoverflow.com/questions/1463510/deploying-cherrypy-daemon
