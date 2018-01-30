@@ -2,7 +2,17 @@ Welcome to the cherrypy-app wiki!
 
 - JSON | XML
 - How to support variety of clients mobile | laptop | watches
-- Resource location querystring | URI path
+
+RESTful
+```
+http://localhost:8080/nirvana/
+http://localhost:8080/nirvana/albums/nevermind/
+```
+vs querystring URI conversion and handling
+```
+http://localhost:8080/?artist=nirvana
+http://localhost:8080/albums/?artist=nirvana&title=nevermind
+```
 
 ## CMDs
 
